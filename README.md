@@ -88,7 +88,7 @@ Ideas and bug reports are welcome. Please open an issue first to discuss what yo
 
 ## License
 
-`ADD_YOUR_LICENSE` (for example MIT). See [LICENSE](LICENSE) for details.
+
 
 ---
 
