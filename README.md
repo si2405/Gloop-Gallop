@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="docs/logo.png" alt="Gloop Gallop logo" width="140" />
+<img src="Assest/logo.png" alt="Gloop Gallop logo" width="140" />
 
 # Gloop Gallop
 
