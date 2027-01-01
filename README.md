@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="Assest/logo.png" alt="Gloop Gallop logo" width="140" />
+<img src="assets/Gloop Gallop game logo.png" alt="Gloop Gallop logo" width="140" />
 
 # Gloop Gallop
 
@@ -36,13 +36,13 @@ In **Gloop Gallop** you build both sides of the chase from your own photos. Race
 ## Trailer
 
 <!-- Replace with your video link, or drag the MP4 into the GitHub editor to embed it -->
-[![Gloop Gallop trailer](docs/trailer-thumbnail.jpg)](YOUR_VIDEO_LINK_HERE)
+[![Gloop Gallop trailer](https://www.facebook.com/share/r/1ATCX5YUfw/)
 
 ## Screenshots
 
 | Home | Character Studio | Custom characters |
 | :---: | :---: | :---: |
-| <img src="docs/screenshots/home-default.jpg" width="240" /> | <img src="docs/screenshots/character-studio.jpg" width="240" /> | <img src="docs/screenshots/home-custom.jpg" width="240" /> |
+| <img src="assets/IMG_20261214_232338.jpg" width="240" /> | <img src="assets/IMG_20261214_232324.jpg" width="240" /> | <img src="assets/IMG_20261214_232415.jpg" width="240" /> |
 
 ## How to play
 
